@@ -1,6 +1,12 @@
 
+# Arquivos de compilação
 **/bin/
 **/obj/
+
+# Visual Studio
 .vs/
 *.user
 *.suo
+
+# Arquivos temporários
+*.log
